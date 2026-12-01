@@ -139,7 +139,6 @@
 
 ### 🔓 Open Pull Requests
 
-- [feat(rules): prove the kit's state machines with gdp-wired and fix the laws the bash broke (SPEC-430)](https://github.com/dwarvesf/dwarves-kit/pull/1210) — `dwarvesf/dwarves-kit`
 - [feat(llm): add Coral Bricks Inference as a verified provider](https://github.com/OpenHands/software-agent-sdk/pull/6063) — `OpenHands/software-agent-sdk`
 - [docs: document options.setCacheKey for OpenAI-compatible providers](https://github.com/Kilo-Org/kilocode/pull/15169) — `Kilo-Org/kilocode`
 - [feat(native): add direct image pixel updates](https://github.com/remorses/gpuix/pull/62) — `remorses/gpuix`
@@ -153,6 +152,7 @@
 
 ### ✅ Merged Pull Requests
 
+- [feat(daemon): shared sharded pi-durable daemon and standalone pi-fabric CLI/TUI](https://github.com/fabric-runtime/pi-fabric/pull/490) — `fabric-runtime/pi-fabric`
 - [feat: integrate reviewed agent and durability improvements](https://github.com/fabric-runtime/pi-fabric/pull/382) — `fabric-runtime/pi-fabric`
 - [feat: integrate reviewed runtime reliability and UI fixes](https://github.com/fabric-runtime/pi-fabric/pull/357) — `fabric-runtime/pi-fabric`
 - [chore(release): 0.129.2](https://github.com/fabric-runtime/pi-fabric/pull/356) — `fabric-runtime/pi-fabric`
@@ -172,10 +172,10 @@
 - [perf(startup): preserve registration contracts and defer entropy engines](https://github.com/fabric-runtime/pi-fabric/pull/208) — `fabric-runtime/pi-fabric`
 - [fix(ci): integrate reviewed preflight and human-wait fixes](https://github.com/fabric-runtime/pi-fabric/pull/207) — `fabric-runtime/pi-fabric`
 - [feat(provider): add opt-in Responses API and settings](https://github.com/Coral-Bricks-AI/pi-coralbricks-provider/pull/11) — `Coral-Bricks-AI/pi-coralbricks-provider`
-- [fix(runtime): project host undefined like JSON into Monty](https://github.com/fabric-runtime/pi-fabric/pull/131) — `fabric-runtime/pi-fabric`
 <details>
-<summary>Show 235 more merged PRs</summary>
+<summary>Show 236 more merged PRs</summary>
 
+- [fix(runtime): project host undefined like JSON into Monty](https://github.com/fabric-runtime/pi-fabric/pull/131) — `fabric-runtime/pi-fabric`
 - [fix(test): keep Windows Monty skill extraction and temp cleanup hermetic](https://github.com/fabric-runtime/pi-fabric/pull/130) — `fabric-runtime/pi-fabric`
 - [gpui: Support in-place image updates](https://github.com/remorses/zed/pull/4) — `remorses/zed`
 - [fix(build): keep lazy imports stable across updates](https://github.com/fabric-runtime/pi-fabric/pull/108) — `fabric-runtime/pi-fabric`
