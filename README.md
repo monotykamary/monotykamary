@@ -143,7 +143,6 @@
 - [docs: document options.setCacheKey for OpenAI-compatible providers](https://github.com/Kilo-Org/kilocode/pull/15169) — `Kilo-Org/kilocode`
 - [feat(native): add direct image pixel updates](https://github.com/remorses/gpuix/pull/62) — `remorses/gpuix`
 - [feat(native): expose native integration snapshots](https://github.com/remorses/gpuix/pull/61) — `remorses/gpuix`
-- [fix: prepend line origin chars in diff.print() output](https://github.com/toss/es-git/pull/213) — `toss/es-git`
 - [fix: respect user's minimumKeyTime for modifier-only hotkeys](https://github.com/kitlangton/Hex/pull/241) — `kitlangton/Hex`
 - [fix: prevent re-entrant event loop hang in main process (18s freeze)](https://github.com/SuperCmdLabs/SuperCmd/pull/388) — `SuperCmdLabs/SuperCmd`
 - [feat(code-review): entity-level semantic diff in the code review panel](https://github.com/warpdotdev/warp/pull/9917) — `warpdotdev/warp`
@@ -152,6 +151,7 @@
 
 ### ✅ Merged Pull Requests
 
+- [fix: prepend line origin chars in diff.print() output](https://github.com/toss/es-git/pull/213) — `toss/es-git`
 - [feat(daemon): shared sharded pi-durable daemon and standalone pi-fabric CLI/TUI](https://github.com/fabric-runtime/pi-fabric/pull/490) — `fabric-runtime/pi-fabric`
 - [feat: integrate reviewed agent and durability improvements](https://github.com/fabric-runtime/pi-fabric/pull/382) — `fabric-runtime/pi-fabric`
 - [feat: integrate reviewed runtime reliability and UI fixes](https://github.com/fabric-runtime/pi-fabric/pull/357) — `fabric-runtime/pi-fabric`
@@ -171,10 +171,10 @@
 - [test(providers): remove incidental shell-output and sleep dependencies](https://github.com/fabric-runtime/pi-fabric/pull/209) — `fabric-runtime/pi-fabric`
 - [perf(startup): preserve registration contracts and defer entropy engines](https://github.com/fabric-runtime/pi-fabric/pull/208) — `fabric-runtime/pi-fabric`
 - [fix(ci): integrate reviewed preflight and human-wait fixes](https://github.com/fabric-runtime/pi-fabric/pull/207) — `fabric-runtime/pi-fabric`
-- [feat(provider): add opt-in Responses API and settings](https://github.com/Coral-Bricks-AI/pi-coralbricks-provider/pull/11) — `Coral-Bricks-AI/pi-coralbricks-provider`
 <details>
-<summary>Show 236 more merged PRs</summary>
+<summary>Show 237 more merged PRs</summary>
 
+- [feat(provider): add opt-in Responses API and settings](https://github.com/Coral-Bricks-AI/pi-coralbricks-provider/pull/11) — `Coral-Bricks-AI/pi-coralbricks-provider`
 - [fix(runtime): project host undefined like JSON into Monty](https://github.com/fabric-runtime/pi-fabric/pull/131) — `fabric-runtime/pi-fabric`
 - [fix(test): keep Windows Monty skill extraction and temp cleanup hermetic](https://github.com/fabric-runtime/pi-fabric/pull/130) — `fabric-runtime/pi-fabric`
 - [gpui: Support in-place image updates](https://github.com/remorses/zed/pull/4) — `remorses/zed`
