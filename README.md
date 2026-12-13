@@ -151,6 +151,7 @@
 
 ### ✅ Merged Pull Requests
 
+- [perf: speed up suggestion and retry edit distances](https://github.com/fabric-runtime/pi-fabric/pull/552) — `fabric-runtime/pi-fabric`
 - [fix: prepend line origin chars in diff.print() output](https://github.com/toss/es-git/pull/213) — `toss/es-git`
 - [feat(daemon): shared sharded pi-durable daemon and standalone pi-fabric CLI/TUI](https://github.com/fabric-runtime/pi-fabric/pull/490) — `fabric-runtime/pi-fabric`
 - [feat: integrate reviewed agent and durability improvements](https://github.com/fabric-runtime/pi-fabric/pull/382) — `fabric-runtime/pi-fabric`
@@ -170,10 +171,10 @@
 - [feat(coralbricks): add the -fast model IDs (glm-5.3-fast, deepseek-v4.1-flash-fast)](https://github.com/anomalyco/models.dev/pull/8753) — `anomalyco/models.dev`
 - [test(providers): remove incidental shell-output and sleep dependencies](https://github.com/fabric-runtime/pi-fabric/pull/209) — `fabric-runtime/pi-fabric`
 - [perf(startup): preserve registration contracts and defer entropy engines](https://github.com/fabric-runtime/pi-fabric/pull/208) — `fabric-runtime/pi-fabric`
-- [fix(ci): integrate reviewed preflight and human-wait fixes](https://github.com/fabric-runtime/pi-fabric/pull/207) — `fabric-runtime/pi-fabric`
 <details>
-<summary>Show 237 more merged PRs</summary>
+<summary>Show 238 more merged PRs</summary>
 
+- [fix(ci): integrate reviewed preflight and human-wait fixes](https://github.com/fabric-runtime/pi-fabric/pull/207) — `fabric-runtime/pi-fabric`
 - [feat(provider): add opt-in Responses API and settings](https://github.com/Coral-Bricks-AI/pi-coralbricks-provider/pull/11) — `Coral-Bricks-AI/pi-coralbricks-provider`
 - [fix(runtime): project host undefined like JSON into Monty](https://github.com/fabric-runtime/pi-fabric/pull/131) — `fabric-runtime/pi-fabric`
 - [fix(test): keep Windows Monty skill extraction and temp cleanup hermetic](https://github.com/fabric-runtime/pi-fabric/pull/130) — `fabric-runtime/pi-fabric`
