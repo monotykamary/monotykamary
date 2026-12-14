@@ -22,6 +22,9 @@
 ## Featured Projects
 
 ### Standalone Projects
+
+- 🪞 **[Reflex](https://github.com/monotykamary/reflex)** — Follow your coding agents across Macs and cloud sandboxes, review their work, and reply from your phone. [Website](https://reflex.farm/)
+- ⌨️ **[Reflex Keyboard](https://github.com/monotykamary/reflex-keyboard)** — An offline Android keyboard for code and everyday text. Slide for symbols, steer the cursor with Space, and use Ctrl and Fn in terminal apps.
 *Independent tools and frameworks I've built.*
 
 - ⚖️ **[gdp-wired](https://github.com/monotykamary/gdp-wired)** — *Active development* — An automatic prover for stateful rules: budgets, caps, rate limits, workflows and access policies in TypeScript. You write the rule and its laws; it proves them with no proof to write, shows a run that breaks a false one, has every proof checked again in Lean, and ships the rule as JavaScript. Site: [gdpwired.dev](https://gdpwired.dev). Installable via `npm i gdp-wired`, with an agent skill.
