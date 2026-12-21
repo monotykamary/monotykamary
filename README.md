@@ -142,6 +142,7 @@
 
 ### 🔓 Open Pull Requests
 
+- [feat: migrate all 303 gdp-wired laws to native Rust SDK and remove TS/oracle bridge](https://github.com/fabric-runtime/jev-fabric/pull/3) — `fabric-runtime/jev-fabric`
 - [feat(llm): add Coral Bricks Inference as a verified provider](https://github.com/OpenHands/software-agent-sdk/pull/6063) — `OpenHands/software-agent-sdk`
 - [docs: document options.setCacheKey for OpenAI-compatible providers](https://github.com/Kilo-Org/kilocode/pull/15169) — `Kilo-Org/kilocode`
 - [feat(native): add direct image pixel updates](https://github.com/remorses/gpuix/pull/62) — `remorses/gpuix`
@@ -149,11 +150,14 @@
 - [fix: respect user's minimumKeyTime for modifier-only hotkeys](https://github.com/kitlangton/Hex/pull/241) — `kitlangton/Hex`
 - [fix: prevent re-entrant event loop hang in main process (18s freeze)](https://github.com/SuperCmdLabs/SuperCmd/pull/388) — `SuperCmdLabs/SuperCmd`
 - [feat(code-review): entity-level semantic diff in the code review panel](https://github.com/warpdotdev/warp/pull/9917) — `warpdotdev/warp`
-- [fix(chunker): propagate render errors instead of silently swallowing](https://github.com/pagedjs/pagedjs/pull/330) — `pagedjs/pagedjs`
 - [feat: implement devcontainer stop and down commands](https://github.com/devcontainers/cli/pull/1041) — `devcontainers/cli`
 
 ### ✅ Merged Pull Requests
 
+- [feat(host): migrate idle windows and route external child questions](https://github.com/fabric-runtime/pi-fabric/pull/563) — `fabric-runtime/pi-fabric`
+- [feat: migrate jev-fabric to 100% native Rust (Forge + cargo-portable, Windows, 303/303 native laws)](https://github.com/fabric-runtime/jev-fabric/pull/2) — `fabric-runtime/jev-fabric`
+- [feat(native): replace C11 proxies with unified Rust binary (Forge + cargo-portable)](https://github.com/fabric-runtime/pi-fabric/pull/562) — `fabric-runtime/pi-fabric`
+- [fix(chunker): propagate render errors instead of silently swallowing](https://github.com/pagedjs/pagedjs/pull/330) — `pagedjs/pagedjs`
 - [perf: speed up suggestion and retry edit distances](https://github.com/fabric-runtime/pi-fabric/pull/552) — `fabric-runtime/pi-fabric`
 - [fix: prepend line origin chars in diff.print() output](https://github.com/toss/es-git/pull/213) — `toss/es-git`
 - [feat(daemon): shared sharded pi-durable daemon and standalone pi-fabric CLI/TUI](https://github.com/fabric-runtime/pi-fabric/pull/490) — `fabric-runtime/pi-fabric`
@@ -170,13 +174,13 @@
 - [feat: port Goby to TypeScript with gdp-wired review policies](https://github.com/Coral-Bricks-AI/goby/pull/2) — `Coral-Bricks-AI/goby`
 - [chore(deps): bump gdp-wired to 0.30.1](https://github.com/fabric-runtime/pi-fabric/pull/307) — `fabric-runtime/pi-fabric`
 - [test(agents): give the offline worker install suite a Windows-sized budget](https://github.com/fabric-runtime/pi-fabric/pull/304) — `fabric-runtime/pi-fabric`
+<details>
+<summary>Show 242 more merged PRs</summary>
+
 - [feat: add canonical WebMCP integration demo](https://github.com/sneharavindra/static-demo-pages/pull/1) — `sneharavindra/static-demo-pages`
 - [feat(coralbricks): add the -fast model IDs (glm-5.3-fast, deepseek-v4.1-flash-fast)](https://github.com/anomalyco/models.dev/pull/8753) — `anomalyco/models.dev`
 - [test(providers): remove incidental shell-output and sleep dependencies](https://github.com/fabric-runtime/pi-fabric/pull/209) — `fabric-runtime/pi-fabric`
 - [perf(startup): preserve registration contracts and defer entropy engines](https://github.com/fabric-runtime/pi-fabric/pull/208) — `fabric-runtime/pi-fabric`
-<details>
-<summary>Show 238 more merged PRs</summary>
-
 - [fix(ci): integrate reviewed preflight and human-wait fixes](https://github.com/fabric-runtime/pi-fabric/pull/207) — `fabric-runtime/pi-fabric`
 - [feat(provider): add opt-in Responses API and settings](https://github.com/Coral-Bricks-AI/pi-coralbricks-provider/pull/11) — `Coral-Bricks-AI/pi-coralbricks-provider`
 - [fix(runtime): project host undefined like JSON into Monty](https://github.com/fabric-runtime/pi-fabric/pull/131) — `fabric-runtime/pi-fabric`
