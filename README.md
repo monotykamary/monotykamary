@@ -142,7 +142,6 @@
 
 ### 🔓 Open Pull Requests
 
-- [feat: migrate all 303 gdp-wired laws to native Rust SDK and remove TS/oracle bridge](https://github.com/fabric-runtime/jev-fabric/pull/3) — `fabric-runtime/jev-fabric`
 - [feat(llm): add Coral Bricks Inference as a verified provider](https://github.com/OpenHands/software-agent-sdk/pull/6063) — `OpenHands/software-agent-sdk`
 - [docs: document options.setCacheKey for OpenAI-compatible providers](https://github.com/Kilo-Org/kilocode/pull/15169) — `Kilo-Org/kilocode`
 - [feat(native): add direct image pixel updates](https://github.com/remorses/gpuix/pull/62) — `remorses/gpuix`
@@ -154,6 +153,10 @@
 
 ### ✅ Merged Pull Requests
 
+- [feat(pi-recall): publish the standalone memory package as pi-recall](https://github.com/fabric-runtime/pi-fabric/pull/566) — `fabric-runtime/pi-fabric`
+- [fix: enforce the QuickJS memory limit, copy mesh events, add an Orca transport](https://github.com/fabric-runtime/pi-fabric/pull/565) — `fabric-runtime/pi-fabric`
+- [fix(native): finish pending pipe I/O and unregister the signal pipe](https://github.com/fabric-runtime/pi-fabric/pull/564) — `fabric-runtime/pi-fabric`
+- [feat: migrate all 303 gdp-wired laws to native Rust SDK and remove TS/oracle bridge](https://github.com/fabric-runtime/jev-fabric/pull/3) — `fabric-runtime/jev-fabric`
 - [feat(host): migrate idle windows and route external child questions](https://github.com/fabric-runtime/pi-fabric/pull/563) — `fabric-runtime/pi-fabric`
 - [feat: migrate jev-fabric to 100% native Rust (Forge + cargo-portable, Windows, 303/303 native laws)](https://github.com/fabric-runtime/jev-fabric/pull/2) — `fabric-runtime/jev-fabric`
 - [feat(native): replace C11 proxies with unified Rust binary (Forge + cargo-portable)](https://github.com/fabric-runtime/pi-fabric/pull/562) — `fabric-runtime/pi-fabric`
@@ -170,13 +173,13 @@
 - [feat: integrate durable execution and participant improvements](https://github.com/fabric-runtime/pi-fabric/pull/344) — `fabric-runtime/pi-fabric`
 - [fix(proofs): include all checked policy sources](https://github.com/fabric-runtime/pi-contour/pull/2) — `fabric-runtime/pi-contour`
 - [feat(proofs): execute checked policies and release 0.5.0](https://github.com/fabric-runtime/pi-contour/pull/1) — `fabric-runtime/pi-contour`
+<details>
+<summary>Show 246 more merged PRs</summary>
+
 - [feat(proofs): migrate verification to gdp-wired](https://github.com/fabric-runtime/pi-fovea/pull/10) — `fabric-runtime/pi-fovea`
 - [feat: port Goby to TypeScript with gdp-wired review policies](https://github.com/Coral-Bricks-AI/goby/pull/2) — `Coral-Bricks-AI/goby`
 - [chore(deps): bump gdp-wired to 0.30.1](https://github.com/fabric-runtime/pi-fabric/pull/307) — `fabric-runtime/pi-fabric`
 - [test(agents): give the offline worker install suite a Windows-sized budget](https://github.com/fabric-runtime/pi-fabric/pull/304) — `fabric-runtime/pi-fabric`
-<details>
-<summary>Show 242 more merged PRs</summary>
-
 - [feat: add canonical WebMCP integration demo](https://github.com/sneharavindra/static-demo-pages/pull/1) — `sneharavindra/static-demo-pages`
 - [feat(coralbricks): add the -fast model IDs (glm-5.3-fast, deepseek-v4.1-flash-fast)](https://github.com/anomalyco/models.dev/pull/8753) — `anomalyco/models.dev`
 - [test(providers): remove incidental shell-output and sleep dependencies](https://github.com/fabric-runtime/pi-fabric/pull/209) — `fabric-runtime/pi-fabric`
